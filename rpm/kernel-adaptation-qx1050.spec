@@ -29,7 +29,7 @@
 %define deviceinfo_bootimg_os_patch_level 0
 
 Version:        7.4.0
-Release:        0.2.rc5
+Release:        0.4.rc5
 
 Provides:       droid-hal-qx1050-kernel
 Provides:       droid-hal-qx1050-kernel-modules
